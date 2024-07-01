@@ -11,6 +11,9 @@ Go to [Manage Game Servers](https://steamcommunity.com/dev/managegameservers) (m
 cd "C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64"
 start /wait cs2.exe -dedicated -console -secure +game_type 0 +game_mode 0 +sv_setsteamaccount <SERVER_ID> +map de_dust2 +exec server.cfg
 ```
+- Localize the highlighted text
+  - Update the `<game install directory>` path to your local game files
+  - Update `<SERVER_ID>` to your Game Login Token
 
 ### Create Config File 
 - Go to `<game install directory>\game\csgo\cfg\`. Create an empty `server.cfg` file.
@@ -66,4 +69,7 @@ mp_roundtime_defuse 10
 mp_warmuptime 300		
 mp_warmuptime_all_players_connected 300
 ```
+
+## Launching Server
+Make sure Hamachi is ON. Adjust any configuration files as needed. Run `start_server.bat`.
 
