@@ -1,5 +1,6 @@
 ## First Time Setup
-(~20 minutes)
+(~20 minutes). This setup heavily refers [this guide](https://hub.tcno.co/games/cs2/dedicated_server/).
+
 ### Generate Game Login Token (Steam Server ID)
 Go to [Manage Game Servers](https://steamcommunity.com/dev/managegameservers) (must be logged into Steam). Use `App ID – 730`, Memo - `<server name>` and click Create. Note down the Server ID. We will use this to replace `<SERVER_ID>` in the next step.
 
@@ -82,7 +83,6 @@ changelevel <map_name> // change map
 ```
 
 ## Favorite Maps
-Full list here - https://developer.valvesoftware.com/wiki/Counter-Strike_2/Maps
 ```
 ar_pool_day
 cs_italy
@@ -97,4 +97,9 @@ de_overpass
 de_thera
 de_vertigo
 ```
+
+## References
+1. [CS2 Game Modes](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive/Game_Modes)
+2. [CS2 Maps](https://developer.valvesoftware.com/wiki/Counter-Strike_2/Maps)
+
 
