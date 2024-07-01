@@ -1,4 +1,5 @@
-## First Time Setup (~10 minutes)
+## First Time Setup
+(~10 minutes)
 ### [Hamachi](https://vpn.net/) Setup
 - Setup LogMeIn Account
 - Download LogMeIn Hamachi VPN Desktop Client.
