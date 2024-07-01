@@ -80,6 +80,7 @@ These commands don’t work in the in-game console (launched with `~`). Run the 
 mp_restartgame <seconds> // restart current game
 mp_warmup_end // immediately end warmup
 changelevel <map_name> // change map
+mp_c4timer <seconds> // change defusal timer
 ```
 
 ## Favorite Maps
