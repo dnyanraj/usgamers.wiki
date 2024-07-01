@@ -12,7 +12,7 @@
     - Starting Money – 16000
     - Death Camera Type – Only First Person / Spectate Team Only
   - Start
-- Once game is launched, open console (~) use command `sv_lan 0`
+- Once game is launched, open console (~) use command `sv_lan 0` to bring server online
 
 ## In-Game Console Commands
 Launch console (~) and use following commands as needed.
