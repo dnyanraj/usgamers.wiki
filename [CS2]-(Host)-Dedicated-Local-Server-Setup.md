@@ -73,11 +73,28 @@ mp_warmuptime_all_players_connected 300
 ## Launching Server
 Make sure Hamachi is ON. Adjust any configuration files as needed. Run `start_server.bat`.
 
-### In-Game Console Commands
+## In-Game Console Commands
 These commands don’t work in the in-game console (launched with `~`). Run the following commands as needed, in the server console (the one launched by running the `start_server.bat` file). Locate the correct console window by minimizing the game window using the windows key.
 ```
 mp_restartgame <seconds> // restart current game
 mp_warmup_end // immediately end warmup
 changelevel <map_name> // change map
+```
+
+## Favorite Maps
+Full list here - https://developer.valvesoftware.com/wiki/Counter-Strike_2/Maps
+```
+ar_pool_day
+cs_italy
+cs_office
+de_ancient
+de_anubis
+de_dust2
+de_inferno
+de_mirage
+de_nuke
+de_overpass
+de_thera
+de_vertigo
 ```
 
