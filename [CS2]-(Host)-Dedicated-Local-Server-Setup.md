@@ -52,7 +52,7 @@ mp_roundtime_defuse 5
 mp_warmuptime 300		
 mp_warmuptime_all_players_connected 300
 ```
-- (Optional) If playing deathmatch, based on our group’s preference, update the following default configuration file permanently – gamemode_deathmatch.cfg. Most common configuration preferences are as follows (no quotes),
+- (Optional) If playing deathmatch, based on our group’s preference, update the following default configuration file permanently – `gamemode_deathmatch.cfg`. Most common configuration preferences are as follows (no quotes),
 ```
 bot_difficulty 3
 bot_quota 10
@@ -72,4 +72,12 @@ mp_warmuptime_all_players_connected 300
 
 ## Launching Server
 Make sure Hamachi is ON. Adjust any configuration files as needed. Run `start_server.bat`.
+
+### In-Game Console Commands
+These commands don’t work in the in-game console (launched with `~`). Run the following commands as needed, in the server console (the one launched by running the `start_server.bat` file). Locate the correct console window by minimizing the game window using the windows key.
+```
+mp_restartgame <seconds> // restart current game
+mp_warmup_end // immediately end warmup
+changelevel <map_name> // change map
+```
 
