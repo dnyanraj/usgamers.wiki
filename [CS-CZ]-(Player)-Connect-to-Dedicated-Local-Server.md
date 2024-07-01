@@ -1,0 +1,3 @@
+- Make sure Hamachi is ON. Launch CSCZ.
+- Option 1 – in-game console (~) use command `connect <host’s IPv4 address>` 
+- Option 2 – in-game > Find Servers > Lan/Friends/History > `server_name` > Connect
