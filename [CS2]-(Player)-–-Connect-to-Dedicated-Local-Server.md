@@ -1,0 +1,3 @@
+- Make sure Hamachi is ON. Launch CS2.
+- Option 1 – in-game console (~) use command `connect <host’s IPv4 address>`
+- Option 2 – in-game > Play > Community Server Browser > Lan/Friends/History > `server_name` > Connect
