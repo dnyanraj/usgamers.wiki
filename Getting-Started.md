@@ -12,15 +12,15 @@
 - To enable developer console on CS2, in game, go to Settings > Game > Enable Developer Console
 
 ## Common Game Controls & Shortcuts 
-| Control | Key |
-| -------- | --- |
-| Buy Menu | B |
-| Buy Previous | B+R |
-| Chat Message | Y |
-| Team Message | U |
-| Radio Messages | Z/X/C |
-| Diffuse Bomb / Take Hostage | E |
-| Spray Logo | T |
-| Flashlight | F| 
-| Night Vision | N |
-| Change Sides (T/CT) | M |
+| Control | Key | Control | Key |
+| -------- | --- | ------| ---- |
+| Buy Menu | B | Display Score | TAB |
+| Buy Previous | B+R | Primary Weapon | 1 |
+| Chat Message | Y | Secondary Weapon | 2 | 
+| Team Message | U | Knife | 3 |
+| Radio Messages | Z/X/C | Granades | 4 |
+| Diffuse Bomb / Take Hostage | E | Bomb | 5 |
+| Spray Logo | T | Reload Weapon | R |
+| Flashlight | F| Previous Weapon | Q |
+| Night Vision | N | Drop Weapon / Bomb | G |
+| Change Sides (T/CT) | M | | |
