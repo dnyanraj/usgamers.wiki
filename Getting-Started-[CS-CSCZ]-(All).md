@@ -1,4 +1,3 @@
-# [CS/CSCZ] (All) – How to Join USGamers Group
 ## First Time Setup (~10 minutes)
 ### [Hamachi](https://vpn.net/) Setup
 - Setup LogMeIn Account
