@@ -4,7 +4,7 @@
 - Setup LogMeIn Account
 - Download LogMeIn Hamachi VPN Desktop Client.
 - Network > Join an existing network - Login Details (Network ID & Password) in WhatsApp Group Description 
-### Steam Setup
+### [Steam](https://store.steampowered.com/) Setup
 - Setup Steam account. Download and install Steam desktop client. 
 - Add these to your library – [CS CZ](https://store.steampowered.com/app/80/CounterStrike_Condition_Zero/) ($9.99), [CS Complete Bundle](https://store.steampowered.com/bundle/236/CounterStrike_Complete/) ($19.99), [CS2](https://store.steampowered.com/app/730/CounterStrike_2/) (Free) 
 - To enable developer console on CS2, in game, go to Settings > Game > Enable Developer Console
