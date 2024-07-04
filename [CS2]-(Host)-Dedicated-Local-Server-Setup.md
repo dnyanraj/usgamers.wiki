@@ -72,7 +72,12 @@ mp_warmuptime_all_players_connected 300
 ```
 
 ## Launching Server
-Make sure Hamachi is ON. Adjust any configuration files as needed. Run `start_server.bat`.
+Make sure Hamachi is ON. Adjust any configuration files as needed. Run `start_server.bat`. Game modes for quick reference,
+```
+Casual: game_type 0 game_mode 0
+Competitive: game_type 0 game_mode 1
+Deathmatch: game_type 1 game_mode 2
+```
 
 ## In-Game Console Commands
 These commands don’t work in the in-game console (launched with `~`). Run the following commands as needed, in the server console (the one launched by running the `start_server.bat` file). Locate the correct console window by minimizing the game window using the windows key.
